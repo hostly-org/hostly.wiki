@@ -1,6 +1,6 @@
-### Getting started
-- [Quickstart][quickstart]
-- [Installation][installation]
+- Getting started
+   - [Quickstart][quickstart]
+   - [Installation][installation]
 - Xamarin host builder (WIP)
    - UseAppSettings (WIP)
    - IXamarinApplication (WIP)
