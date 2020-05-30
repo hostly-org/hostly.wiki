@@ -2,11 +2,17 @@
 - [Quickstart][quickstart]
 - [Installation][installation]
 ### Xamarin host builder
-- UseApplication (WIP)
-- UseStartup (WIP)
-- UsePlatform (WIP)
 - UseAppSettings (WIP)
-
+#### IXamarinApplication
+- UseApplication (WIP)
+#### IXamarinStartup
+- UseStartup (WIP)
+#### IXamarinPlatform
+- UsePlatform (WIP)
+### Xamarin host
+- Start (WIP)
+- Stop (WIP)
+### Xamarin host lifetime
 
 [quickstart]: https://github.com/hostly-org/hostly/wiki/Quickstart
 
