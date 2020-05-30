@@ -7,8 +7,8 @@
        - UseApplication (WIP)
    - IXamarinStartup (WIP)
        - UseStartup (WIP)
-- IXamarinPlatform (WIP)
-   - UsePlatform (WIP)
+   - IXamarinPlatform (WIP)
+       - UsePlatform (WIP)
 - Xamarin host
 - Xamarin host lifetime (WIP)
 
