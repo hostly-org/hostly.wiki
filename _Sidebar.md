@@ -1,4 +1,4 @@
-# Getting started
-* [Installation][installation]
+### Getting started
+#### [Installation][installation]
 
 [installation]: https://github.com/hostly-org/hostly/wiki/Installation
