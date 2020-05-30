@@ -1,4 +1,3 @@
-# Installation
 ## Packages
 Please install all of the packages described below
 ### Hostly [NuGet link](https://www.nuget.org/packages/Hostly/)
