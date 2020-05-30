@@ -9,9 +9,7 @@
        - UseStartup (WIP)
 - IXamarinPlatform (WIP)
    - UsePlatform (WIP)
-- Xamarin host (WIP)
-   - Start (WIP)
-   - Stop (WIP)
+- Xamarin host
 - Xamarin host lifetime (WIP)
 
 [quickstart]: https://github.com/hostly-org/hostly/wiki/Quickstart
