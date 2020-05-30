@@ -1,6 +1,6 @@
 ### Getting started
-#### [Installation][installation]
-#### [Quickstart][quickstart]
+- [Quickstart][quickstart]
+- [Installation][installation]
 
 
 [quickstart]: https://github.com/hostly-org/hostly/wiki/Quickstart
